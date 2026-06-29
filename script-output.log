@@ -1,0 +1,359 @@
+[STEP] Creating site folder: D:\Apps\q\Test-Vault
+[STEP] Copying Quartz template into new site
+[STEP] Replacing content with your new vault
+[STEP] Updating quartz.config.ts
+[STEP] Updating package.json metadata
+[STEP] Updating workflow branch targets
+[STEP] Installing dependencies
+
+added 487 packages, and audited 488 packages in 8s
+
+175 packages are looking for funding
+  run `npm fund` for details
+
+10 vulnerabilities (3 moderate, 7 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+npm warn allow-scripts 3 packages have install scripts not yet covered by allowScripts:
+npm warn allow-scripts   @parcel/watcher@2.5.6 (install: node scripts/build-from-source.js)
+npm warn allow-scripts   esbuild@0.25.9 (postinstall: node install.js)
+npm warn allow-scripts   sharp@0.34.3 (install: node install/check.js)
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+[STEP] Running checks
+
+> test-vault@4.5.2 check
+> tsc --noEmit && npx prettier . --check
+
+Checking formatting...
+[warn] _test-vault/index.md
+[warn] content/index.md
+[warn] package-lock.json
+[warn] package.json
+[warn] Code style issues found in 4 files. Run Prettier with --write to fix.
+[STEP] Building Quartz
+
+ Quartz v4.5.2  
+
+Cleaned output directory `public` in 4ms
+Found 1 input files from `content` in 9ms
+Parsing input files using 1 threads
+
+Warning: couldn't find git repository for content
+Parsed 1 Markdown files in 74ms
+Filtered out 0 files in 33╬╝s
+Emitting files
+Emitted 15 files to `public` in 179ms
+Done processing 1 files in 268ms
+[STEP] Initializing git and committing
+Initialized empty Git repository in D:/Apps/q/Test-Vault/.git/
+Switched to a new branch 'my-quartz-v4'
+warning: in the working copy of 'READY-FOR-DEPLOYMENT.txt', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of '_test-vault/index.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'content/index.md', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'package-lock.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'package.json', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'script-output.log', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'scripts/new-vault-repo.ps1', CRLF will be replaced by LF the next time Git touches it
+[my-quartz-v4 (root-commit) 38c8c7f] init: create Test-Vault Quartz site from vault
+ 289 files changed, 37693 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .github/FUNDING.yml
+ create mode 100644 .github/ISSUE_TEMPLATE/bug_report.md
+ create mode 100644 .github/ISSUE_TEMPLATE/feature_request.md
+ create mode 100644 .github/dependabot.yml
+ create mode 100644 .github/pull_request_template.md
+ create mode 100644 .github/workflows/ci.yaml
+ create mode 100644 .github/workflows/deploy-to-github-pages.yaml
+ create mode 100644 .node-version
+ create mode 100644 .npmrc
+ create mode 100644 .prettierignore
+ create mode 100644 .prettierrc
+ create mode 100644 CODE_OF_CONDUCT.md
+ create mode 100644 DEPLOYMENT-GUIDE.md
+ create mode 100644 Dockerfile
+ create mode 100644 LICENSE.txt
+ create mode 100644 PRODUCTION-READINESS.md
+ create mode 100644 README.md
+ create mode 100644 READY-FOR-DEPLOYMENT.txt
+ create mode 100644 _test-vault/index.md
+ create mode 100644 content/index.md
+ create mode 100644 docs/advanced/architecture.md
+ create mode 100644 docs/advanced/creating components.md
+ create mode 100644 docs/advanced/index.md
+ create mode 100644 docs/advanced/making plugins.md
+ create mode 100644 docs/advanced/paths.md
+ create mode 100644 docs/authoring content.md
+ create mode 100644 docs/build.md
+ create mode 100644 docs/configuration.md
+ create mode 100644 docs/features/Citations.md
+ create mode 100644 docs/features/Docker Support.md
+ create mode 100644 docs/features/Latex.md
+ create mode 100644 docs/features/Mermaid diagrams.md
+ create mode 100644 docs/features/Obsidian compatibility.md
+ create mode 100644 docs/features/OxHugo compatibility.md
+ create mode 100644 docs/features/RSS Feed.md
+ create mode 100644 docs/features/Roam Research compatibility.md
+ create mode 100644 docs/features/SPA Routing.md
+ create mode 100644 docs/features/backlinks.md
+ create mode 100644 docs/features/breadcrumbs.md
+ create mode 100644 docs/features/callouts.md
+ create mode 100644 docs/features/comments.md
+ create mode 100644 docs/features/darkmode.md
+ create mode 100644 docs/features/explorer.md
+ create mode 100644 docs/features/folder and tag listings.md
+ create mode 100644 docs/features/full-text search.md
+ create mode 100644 docs/features/graph view.md
+ create mode 100644 docs/features/i18n.md
+ create mode 100644 docs/features/index.md
+ create mode 100644 docs/features/popover previews.md
+ create mode 100644 docs/features/private pages.md
+ create mode 100644 docs/features/reader mode.md
+ create mode 100644 docs/features/recent notes.md
+ create mode 100644 docs/features/social images.md
+ create mode 100644 docs/features/syntax highlighting.md
+ create mode 100644 docs/features/table of contents.md
+ create mode 100644 docs/features/upcoming features.md
+ create mode 100644 docs/features/wikilinks.md
+ create mode 100644 docs/hosting.md
+ create mode 100644 docs/images/custom-social-image-preview-dark.png
+ create mode 100644 docs/images/custom-social-image-preview-light.png
+ create mode 100644 docs/images/dns records.png
+ create mode 100644 docs/images/giscus-discussion.png
+ create mode 100644 docs/images/giscus-example.png
+ create mode 100644 docs/images/giscus-repo.png
+ create mode 100644 docs/images/giscus-results.png
+ create mode 100644 docs/images/github-init-repo-options.png
+ create mode 100644 docs/images/github-quick-setup.png
+ create mode 100644 docs/images/quartz transform pipeline.png
+ create mode 100644 docs/images/quartz-layout-desktop.png
+ create mode 100644 docs/images/quartz-layout-mobile.png
+ create mode 100644 docs/images/quartz-layout-tablet.png
+ create mode 100644 docs/images/social-image-preview-dark.png
+ create mode 100644 docs/images/social-image-preview-light.png
+ create mode 100644 docs/index.md
+ create mode 100644 docs/layout-components.md
+ create mode 100644 docs/layout.md
+ create mode 100644 docs/migrating from Quartz 3.md
+ create mode 100644 docs/philosophy.md
+ create mode 100644 docs/plugins/AliasRedirects.md
+ create mode 100644 docs/plugins/Assets.md
+ create mode 100644 docs/plugins/CNAME.md
+ create mode 100644 docs/plugins/Citations.md
+ create mode 100644 docs/plugins/ComponentResources.md
+ create mode 100644 docs/plugins/ContentIndex.md
+ create mode 100644 docs/plugins/ContentPage.md
+ create mode 100644 docs/plugins/CrawlLinks.md
+ create mode 100644 docs/plugins/CreatedModifiedDate.md
+ create mode 100644 docs/plugins/CustomOgImages.md
+ create mode 100644 docs/plugins/Description.md
+ create mode 100644 docs/plugins/ExplicitPublish.md
+ create mode 100644 docs/plugins/Favicon.md
+ create mode 100644 docs/plugins/FolderPage.md
+ create mode 100644 docs/plugins/Frontmatter.md
+ create mode 100644 docs/plugins/GitHubFlavoredMarkdown.md
+ create mode 100644 docs/plugins/HardLineBreaks.md
+ create mode 100644 docs/plugins/Latex.md
+ create mode 100644 docs/plugins/NotFoundPage.md
+ create mode 100644 docs/plugins/ObsidianFlavoredMarkdown.md
+ create mode 100644 docs/plugins/OxHugoFlavoredMarkdown.md
+ create mode 100644 docs/plugins/RemoveDrafts.md
+ create mode 100644 docs/plugins/RoamFlavoredMarkdown.md
+ create mode 100644 docs/plugins/Static.md
+ create mode 100644 docs/plugins/SyntaxHighlighting.md
+ create mode 100644 docs/plugins/TableOfContents.md
+ create mode 100644 docs/plugins/TagPage.md
+ create mode 100644 docs/plugins/index.md
+ create mode 100644 docs/setting up your GitHub repository.md
+ create mode 100644 docs/showcase.md
+ create mode 100644 docs/tags/component.md
+ create mode 100644 docs/tags/plugin.md
+ create mode 100644 docs/upgrading.md
+ create mode 100644 globals.d.ts
+ create mode 100644 index.d.ts
+ create mode 100644 package-lock.json
+ create mode 100644 package.json
+ create mode 100644 quartz.config.ts
+ create mode 100644 quartz.layout.ts
+ create mode 100644 quartz/bootstrap-cli.mjs
+ create mode 100644 quartz/bootstrap-worker.mjs
+ create mode 100644 quartz/build.ts
+ create mode 100644 quartz/cfg.ts
+ create mode 100644 quartz/cli/args.js
+ create mode 100644 quartz/cli/constants.js
+ create mode 100644 quartz/cli/handlers.js
+ create mode 100644 quartz/cli/helpers.js
+ create mode 100644 quartz/components/ArticleTitle.tsx
+ create mode 100644 quartz/components/Backlinks.tsx
+ create mode 100644 quartz/components/Body.tsx
+ create mode 100644 quartz/components/Breadcrumbs.tsx
+ create mode 100644 quartz/components/Comments.tsx
+ create mode 100644 quartz/components/ConditionalRender.tsx
+ create mode 100644 quartz/components/ContentMeta.tsx
+ create mode 100644 quartz/components/Darkmode.tsx
+ create mode 100644 quartz/components/Date.tsx
+ create mode 100644 quartz/components/DesktopOnly.tsx
+ create mode 100644 quartz/components/Explorer.tsx
+ create mode 100644 quartz/components/Flex.tsx
+ create mode 100644 quartz/components/Footer.tsx
+ create mode 100644 quartz/components/Graph.tsx
+ create mode 100644 quartz/components/Head.tsx
+ create mode 100644 quartz/components/Header.tsx
+ create mode 100644 quartz/components/MobileOnly.tsx
+ create mode 100644 quartz/components/OverflowList.tsx
+ create mode 100644 quartz/components/PageList.tsx
+ create mode 100644 quartz/components/PageTitle.tsx
+ create mode 100644 quartz/components/ReaderMode.tsx
+ create mode 100644 quartz/components/RecentNotes.tsx
+ create mode 100644 quartz/components/Search.tsx
+ create mode 100644 quartz/components/Spacer.tsx
+ create mode 100644 quartz/components/TableOfContents.tsx
+ create mode 100644 quartz/components/TagList.tsx
+ create mode 100644 quartz/components/index.ts
+ create mode 100644 quartz/components/pages/404.tsx
+ create mode 100644 quartz/components/pages/Content.tsx
+ create mode 100644 quartz/components/pages/FolderContent.tsx
+ create mode 100644 quartz/components/pages/TagContent.tsx
+ create mode 100644 quartz/components/renderPage.tsx
+ create mode 100644 quartz/components/scripts/callout.inline.ts
+ create mode 100644 quartz/components/scripts/checkbox.inline.ts
+ create mode 100644 quartz/components/scripts/clipboard.inline.ts
+ create mode 100644 quartz/components/scripts/comments.inline.ts
+ create mode 100644 quartz/components/scripts/darkmode.inline.ts
+ create mode 100644 quartz/components/scripts/explorer.inline.ts
+ create mode 100644 quartz/components/scripts/graph.inline.ts
+ create mode 100644 quartz/components/scripts/mermaid.inline.ts
+ create mode 100644 quartz/components/scripts/popover.inline.ts
+ create mode 100644 quartz/components/scripts/readermode.inline.ts
+ create mode 100644 quartz/components/scripts/search.inline.ts
+ create mode 100644 quartz/components/scripts/spa.inline.ts
+ create mode 100644 quartz/components/scripts/toc.inline.ts
+ create mode 100644 quartz/components/scripts/util.ts
+ create mode 100644 quartz/components/styles/backlinks.scss
+ create mode 100644 quartz/components/styles/breadcrumbs.scss
+ create mode 100644 quartz/components/styles/clipboard.scss
+ create mode 100644 quartz/components/styles/contentMeta.scss
+ create mode 100644 quartz/components/styles/darkmode.scss
+ create mode 100644 quartz/components/styles/explorer.scss
+ create mode 100644 quartz/components/styles/footer.scss
+ create mode 100644 quartz/components/styles/graph.scss
+ create mode 100644 quartz/components/styles/legacyToc.scss
+ create mode 100644 quartz/components/styles/listPage.scss
+ create mode 100644 quartz/components/styles/mermaid.inline.scss
+ create mode 100644 quartz/components/styles/popover.scss
+ create mode 100644 quartz/components/styles/readermode.scss
+ create mode 100644 quartz/components/styles/recentNotes.scss
+ create mode 100644 quartz/components/styles/search.scss
+ create mode 100644 quartz/components/styles/toc.scss
+ create mode 100644 quartz/components/types.ts
+ create mode 100644 quartz/i18n/index.ts
+ create mode 100644 quartz/i18n/locales/ar-SA.ts
+ create mode 100644 quartz/i18n/locales/ca-ES.ts
+ create mode 100644 quartz/i18n/locales/cs-CZ.ts
+ create mode 100644 quartz/i18n/locales/de-DE.ts
+ create mode 100644 quartz/i18n/locales/definition.ts
+ create mode 100644 quartz/i18n/locales/en-GB.ts
+ create mode 100644 quartz/i18n/locales/en-US.ts
+ create mode 100644 quartz/i18n/locales/es-ES.ts
+ create mode 100644 quartz/i18n/locales/fa-IR.ts
+ create mode 100644 quartz/i18n/locales/fi-FI.ts
+ create mode 100644 quartz/i18n/locales/fr-FR.ts
+ create mode 100644 quartz/i18n/locales/hu-HU.ts
+ create mode 100644 quartz/i18n/locales/id-ID.ts
+ create mode 100644 quartz/i18n/locales/it-IT.ts
+ create mode 100644 quartz/i18n/locales/ja-JP.ts
+ create mode 100644 quartz/i18n/locales/ko-KR.ts
+ create mode 100644 quartz/i18n/locales/lt-LT.ts
+ create mode 100644 quartz/i18n/locales/nb-NO.ts
+ create mode 100644 quartz/i18n/locales/nl-NL.ts
+ create mode 100644 quartz/i18n/locales/pl-PL.ts
+ create mode 100644 quartz/i18n/locales/pt-BR.ts
+ create mode 100644 quartz/i18n/locales/ro-RO.ts
+ create mode 100644 quartz/i18n/locales/ru-RU.ts
+ create mode 100644 quartz/i18n/locales/th-TH.ts
+ create mode 100644 quartz/i18n/locales/tr-TR.ts
+ create mode 100644 quartz/i18n/locales/uk-UA.ts
+ create mode 100644 quartz/i18n/locales/vi-VN.ts
+ create mode 100644 quartz/i18n/locales/zh-CN.ts
+ create mode 100644 quartz/i18n/locales/zh-TW.ts
+ create mode 100644 quartz/plugins/emitters/404.tsx
+ create mode 100644 quartz/plugins/emitters/aliases.ts
+ create mode 100644 quartz/plugins/emitters/assets.ts
+ create mode 100644 quartz/plugins/emitters/cname.ts
+ create mode 100644 quartz/plugins/emitters/componentResources.ts
+ create mode 100644 quartz/plugins/emitters/contentIndex.tsx
+ create mode 100644 quartz/plugins/emitters/contentPage.tsx
+ create mode 100644 quartz/plugins/emitters/favicon.ts
+ create mode 100644 quartz/plugins/emitters/folderPage.tsx
+ create mode 100644 quartz/plugins/emitters/helpers.ts
+ create mode 100644 quartz/plugins/emitters/index.ts
+ create mode 100644 quartz/plugins/emitters/ogImage.tsx
+ create mode 100644 quartz/plugins/emitters/static.ts
+ create mode 100644 quartz/plugins/emitters/tagPage.tsx
+ create mode 100644 quartz/plugins/filters/draft.ts
+ create mode 100644 quartz/plugins/filters/explicit.ts
+ create mode 100644 quartz/plugins/filters/index.ts
+ create mode 100644 quartz/plugins/index.ts
+ create mode 100644 quartz/plugins/transformers/citations.ts
+ create mode 100644 quartz/plugins/transformers/description.ts
+ create mode 100644 quartz/plugins/transformers/frontmatter.ts
+ create mode 100644 quartz/plugins/transformers/gfm.ts
+ create mode 100644 quartz/plugins/transformers/index.ts
+ create mode 100644 quartz/plugins/transformers/lastmod.ts
+ create mode 100644 quartz/plugins/transformers/latex.ts
+ create mode 100644 quartz/plugins/transformers/linebreaks.ts
+ create mode 100644 quartz/plugins/transformers/links.ts
+ create mode 100644 quartz/plugins/transformers/ofm.ts
+ create mode 100644 quartz/plugins/transformers/oxhugofm.ts
+ create mode 100644 quartz/plugins/transformers/roam.ts
+ create mode 100644 quartz/plugins/transformers/syntax.ts
+ create mode 100644 quartz/plugins/transformers/toc.ts
+ create mode 100644 quartz/plugins/types.ts
+ create mode 100644 quartz/plugins/vfile.ts
+ create mode 100644 quartz/processors/emit.ts
+ create mode 100644 quartz/processors/filter.ts
+ create mode 100644 quartz/processors/parse.ts
+ create mode 100644 quartz/static/giscus/dark.css
+ create mode 100644 quartz/static/giscus/light.css
+ create mode 100644 quartz/static/icon.png
+ create mode 100644 quartz/static/og-image.png
+ create mode 100644 quartz/styles/base.scss
+ create mode 100644 quartz/styles/callouts.scss
+ create mode 100644 quartz/styles/custom.scss
+ create mode 100644 quartz/styles/syntax.scss
+ create mode 100644 quartz/styles/variables.scss
+ create mode 100644 quartz/util/clone.ts
+ create mode 100644 quartz/util/ctx.ts
+ create mode 100644 quartz/util/emoji.ts
+ create mode 100644 quartz/util/emojimap.json
+ create mode 100644 quartz/util/escape.ts
+ create mode 100644 quartz/util/fileTrie.test.ts
+ create mode 100644 quartz/util/fileTrie.ts
+ create mode 100644 quartz/util/glob.ts
+ create mode 100644 quartz/util/jsx.tsx
+ create mode 100644 quartz/util/lang.ts
+ create mode 100644 quartz/util/log.ts
+ create mode 100644 quartz/util/og.tsx
+ create mode 100644 quartz/util/path.test.ts
+ create mode 100644 quartz/util/path.ts
+ create mode 100644 quartz/util/perf.ts
+ create mode 100644 quartz/util/random.ts
+ create mode 100644 quartz/util/resources.tsx
+ create mode 100644 quartz/util/sourcemap.ts
+ create mode 100644 quartz/util/theme.ts
+ create mode 100644 quartz/util/trace.ts
+ create mode 100644 quartz/worker.ts
+ create mode 100644 script-output.log
+ create mode 100644 scripts/new-vault-repo.ps1
+ create mode 100644 tsconfig.json
+[STEP] Creating GitHub repository: Zafaranii/Test-Vault
+gh.exe : Flag --confirm has been deprecated, Pass any argument to skip confirmation prompt
+At D:\Apps\q\quartz-v4\scripts\new-vault-repo.ps1:137 char:3
++   & gh repo create $fullName --public --confirm --description "$SiteT ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flag --confirm ...irmation prompt:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
