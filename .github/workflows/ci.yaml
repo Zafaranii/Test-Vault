@@ -4,7 +4,7 @@ on:
   pull_request:
   push:
     branches:
-      - my-quartz-v4
+      - main
   workflow_dispatch:
 
 jobs:
@@ -43,4 +43,4 @@ jobs:
         run: npm test
 
       - name: Ensure Quartz builds, check bundle info
-        run: npx quartz build --bundleInfo
+        run: node ./quartz/bootstrap-cli.mjs build --bundleInfo
